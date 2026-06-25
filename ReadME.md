@@ -122,12 +122,5 @@ CodeAlpha_EDA_Project/
 
 This project demonstrates a complete Exploratory Data Analysis workflow using Python. It highlights customer satisfaction trends, purchasing behavior, and review characteristics while showcasing practical data analysis and visualization skills.
 
----
 
-## 👨‍💻 Author
 
-**Mohit Shrivastav**
-
-B.Tech Computer Science Engineering Student
-
-Aspiring Data Analyst | Python | SQL | Power BI | Excel | Data Visualization
